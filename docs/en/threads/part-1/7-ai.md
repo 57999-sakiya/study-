@@ -1,0 +1,166 @@
+---
+title: "Learning English with AI: From Practice to Real Delivery"
+description: Use English baselines, authentic material, guided practice, four-skill feedback, and delayed retesting instead of outsourcing English ability to one AI product.
+updated: 2026-08-24
+sources_checked: 2026-08-24
+---
+
+# Learning English with AI: From Practice to Real Delivery
+
+AI can shorten the time needed to find material, create exercises, and receive first-pass feedback. It cannot perform your retrieval, listening discrimination, articulatory movement, judgment, or real communication. This chapter asks one question: **how can AI enter English practice without becoming a substitute for English ability?**
+
+The site-wide loop of problem, baseline, practice, delivery, verification, and review is in [Learning Anything with AI](../part-3/1-ai-learning.md). This page keeps only the English-specific work.
+
+> Product features were checked on **24 August 2026**. Study, project, voice, and writing features vary by region, language, device, account, and plan; check the official page before use.
+
+## Define “Can Use English”
+
+Do not start with hours or word counts. Write one real task first:
+
+```text
+Scenario: I need to introduce an AI project in an English online meeting.
+Audience: Three overseas colleagues who do not know the technical details.
+Definition of done: Explain the problem, proposal, risks, and next action in three minutes; handle two follow-up questions; send a follow-up email under 150 words.
+Deadline: 2026-09-30.
+Evidence: Raw recording, transcript, question log, email draft, and revision.
+```
+
+A useful goal contains a situation, audience, action, acceptance criteria, deadline, and evidence location. AI can help you practise and check; it cannot define completion for you.
+
+## 1. Save a Baseline Before AI Enters
+
+Do not ask AI to translate, edit, or hint on the first attempt. Complete four 10–15 minute tasks on one topic:
+
+1. **Listening**: hear a two-to-four-minute authentic clip and write the gist, three details, and one uncertainty;
+2. **Reading**: read one page and write a five-sentence summary plus one counterexample;
+3. **Speaking**: speak for two uninterrupted minutes and save the raw recording;
+4. **Writing**: write a 120–180-word work email without a dictionary or AI rewrite.
+
+Score task completion, comprehensibility, accuracy and range, organisation and fluency, and revision and transfer from 0 to 2. Store samples, reasons, and error evidence in the [English Diagnostic](../../templates/english-diagnostic.md). Without a baseline, you cannot tell whether AI improved ability or merely polished a product.
+
+## 2. Use One Task Card Every Time
+
+```markdown
+# English Task Card
+
+Date: YYYY-MM-DD
+Real situation:
+Action: understand / read / say / write / ask / revise
+Acceptance criteria:
+Material and source:
+Unaided baseline location:
+AI may: prompt / question / correct / generate parallel tasks
+AI may not: answer for me / rewrite a whole section / invent a source
+Output location:
+Feedback evidence:
+Recurring error:
+Smallest next task:
+```
+
+At the end choose one or two errors that most affect communication and do a parallel task. Do not collect fifteen suggestions without using them again.
+
+## 3. Vocabulary: From Recognition to Use
+
+Choose 8–12 high-value chunks from authentic material each week. Save pronunciation, part of speech, collocations, the original sentence, your own sentence, a close alternative, and one retrieval attempt.
+
+AI can generate cloze, correction, and substitution tasks, but check meanings, collocations, and examples against a learner dictionary or real corpus. Schedule four contacts: understand and read aloud on day one, retrieve and make a sentence on day two, use it in speech or email within a week, and transfer it to a new situation after two weeks.
+
+The acceptance test is not “how many I saved”. It is whether you can use the chunk correctly without a cue and be understood.
+
+## 4. Listening: Split “I Didn’t Understand”
+
+First write only the gist and certain details without subtitles. Then label the problem:
+
+- unknown vocabulary;
+- known words hidden by linking, reduction, or stress;
+- sentence structure not parsed;
+- insufficient background knowledge;
+- speed, accent, or temporary attention failure.
+
+Ask AI for one small clue, then replay 10–20 seconds. Do not request a full translation immediately. Close the subtitles, paraphrase the clip, and record what remains uncertain.
+
+## 5. Speaking and Pronunciation: Optimise Communication
+
+A 12-minute session:
+
+1. explain a real problem for two minutes without a script;
+2. ask AI to record only unclear points, broken logic, and places that need clarification;
+3. choose one high-impact pronunciation or chunk issue and repeat it slowly five times;
+4. answer an unprepared follow-up question;
+5. save the raw and retest recordings.
+
+Speech recognition is a clue, not proof of natural pronunciation. The stronger test is whether a trustworthy listener understands once, whether repetition is needed, and whether you can continue in a new question.
+
+## 6. Reading: Train the Evidence Chain
+
+Before AI, mark claims, evidence, definitions, examples, and unknowns. Then ask AI to compare your marks and quote the original locations. Do not accept “the article basically says”.
+
+After closing the material answer: What problem is the author solving? Which evidence supports each conclusion? What is a counterexample? What survives if the setting changes to your work? This is how reading transfers into judgment.
+
+## 7. Writing: Keep the Author’s Hand
+
+Write the first draft yourself. Ask AI for layered feedback on facts and sources, task completion, structure and logic, language errors, tone, and privacy risk. Fix only the three changes that matter most and explain each one in your own words.
+
+Do not accept a whole rewritten paragraph by default. Keep the original, suggestions, final version, and a new similar email. If the final text is polished but you cannot explain the important edits, the ability is not stable yet.
+
+## 8. Choose Tools Without Confusing Functions
+
+| Task | Useful capability | Verify yourself |
+| --- | --- | --- |
+| Guided learning | Study mode, layered questions, quizzes | Does it let you answer first? Are explanations sourced? |
+| Long-running context | Project spaces and permitted files | Permissions, retention, memory scope, export |
+| Learning from sources | File questions, NotebookLM | Original page, rights, privacy, material boundaries |
+| Online research | Citation-enabled search | Open the primary page and check the claim |
+| Writing feedback | Language models and writing tools | Keep the draft and understand each change |
+| Speaking practice | Voice conversations | Recognition is not natural pronunciation; features change |
+
+This is not a ranking. Check upload permission, exportability, reviewability, and total cost first. Store goals, samples, errors, and next actions in [Learning State](../../templates/learning-state.md) or [AI Learning Log](../../templates/ai-learning-log.md). Platform memory is only a convenience layer.
+
+## 9. Feedback and Retesting
+
+```text
+Restate the task and acceptance criteria. Let me attempt it first.
+Separate feedback into task completion, comprehensibility, accuracy, organisation/fluency, vocabulary/grammar, pronunciation, and transfer.
+Choose only the one to three issues in each category that most affect the result, cite evidence, and mark confidence.
+Give one minimal hint and one parallel task. Do not complete the final answer.
+```
+
+On day 30 and week 12, retest with the same topic, similar time, and the same restrictions. Compare raw samples, not only AI-edited products. Progress means less prompting, fewer repeated errors, faster real-task completion, and transfer to a new setting.
+
+## 10. Seven Days, Thirty Days, Twelve Weeks
+
+### Seven days: one complete loop
+
+- save at least one baseline sample;
+- complete three sessions with the task card;
+- keep raw output, feedback, and one parallel task each time;
+- record one error that most affects communication.
+
+### Thirty days: an error library
+
+- complete at least four similar real tasks;
+- classify vocabulary, listening, syntax, organisation, pronunciation, and transfer errors;
+- compare first attempts and retests rather than treating rewriting as growth;
+- remove tool steps that do not improve the result.
+
+### Twelve weeks: a real English delivery
+
+- complete a meeting, presentation, email, document, or cross-cultural collaboration task;
+- keep recording, transcript, feedback, revision, and retest;
+- ask a real audience whether the message was understood and the next step was clear;
+- write the result back into the [English Diagnostic](../../templates/english-diagnostic.md).
+
+## Privacy, Copyright, and Official Sources
+
+Do not upload customer, colleague, student, child, medical, identity, or unpublished contract data to an unapproved tool. Public comments and pages can still contain personal data; consider permission, minimum necessary scope, and retention. Use copyrighted material only within your rights and preserve source and licence records.
+
+- OpenAI: [Study Mode](https://openai.com/zh-Hans-CN/index/chatgpt-study-mode/); [Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects)
+- Google: [Learning tools in Gemini](https://support.google.com/gemini/answer/16448384); [Quizzes and flashcards](https://support.google.com/gemini/answer/16275879); [Gemini Live](https://support.google.com/gemini/answer/15274899)
+- Anthropic: [What are projects?](https://support.claude.com/en/articles/9517075-what-are-projects)
+- Google: [NotebookLM](https://notebooklm.google/)
+- Perplexity: [Help Center](https://www.perplexity.ai/help-center/)
+- DeepL: [DeepL Write](https://www.deepl.com/write)
+
+These pages document product functions, not rankings or outcome guarantees. Next verification date: 24 August 2026.
+
+Previous: [6. Writing](6-writing.md) | Next: [Learning Anything with AI](../part-3/1-ai-learning.md) | Template: [AI Learning Log](../../templates/ai-learning-log.md)

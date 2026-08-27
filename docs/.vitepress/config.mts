@@ -1,0 +1,141 @@
+import { defineConfig } from "vitepress";
+import { enNavigation, toSidebar, zhNavigation } from "./navigation.mjs";
+
+const origin = "https://byoungd.github.io";
+const base = "/up/";
+const siteUrl = `${origin}${base}`;
+const defaultDescription =
+  "帮助普通人在 AI 时代持续学习、完成真实项目、穿越人生低谷并留下成长证据的开放指南。";
+const defaultDescriptionEn =
+  "An open guide to learning continuously, completing real projects, moving through difficult seasons, and preserving evidence of growth in the AI era.";
+
+function routeFromRelativePath(relativePath: string) {
+  const clean = relativePath
+    .replace(/(^|\/)(README|index)\.md$/, "$1")
+    .replace(/\.md$/, "")
+    .replace(/^index$/, "");
+  return clean ? `${clean.replace(/^\//, "")}` : "";
+}
+
+const legacyHashRedirect = `
+(function () {
+  var hash = window.location.hash || '';
+  if (!hash.startsWith('#/')) return;
+  var raw = hash.slice(2).split('?id=')[0].split('#')[0];
+  var clean = raw.replace(/^\\/+|\\/+$/g, '').replace(/\\/README(?:\\.md)?$/i, '');
+  var target = '${base}' + (clean ? clean + '/' : '');
+  if (window.location.pathname + window.location.search !== target) window.location.replace(target);
+})();`;
+
+export default defineConfig({
+  lang: "zh-CN",
+  title: "AI 时代终身学习指南",
+  description: defaultDescription,
+  base,
+  cleanUrls: true,
+  lastUpdated: true,
+  srcExclude: ["SUMMARY.md", "en/SUMMARY.md"],
+  sitemap: { hostname: siteUrl },
+  rewrites: {
+    "README.md": "index.md",
+    "en/README.md": "en/index.md",
+    "threads/archive/README.md": "threads/archive/index.md",
+    "en/threads/archive/README.md": "en/threads/archive/index.md",
+  },
+  head: [
+    ["meta", { name: "theme-color", content: "#1f6f5c" }],
+    ["meta", { name: "author", content: "byoungd and contributors" }],
+    ["meta", { name: "twitter:card", content: "summary_large_image" }],
+    ["script", {}, legacyHashRedirect],
+  ],
+  locales: {
+    root: {
+      label: "简体中文",
+      lang: "zh-CN",
+      title: "AI 时代终身学习指南",
+      description: defaultDescription,
+      themeConfig: {
+        siteTitle: "AI 时代终身学习指南",
+        nav: [
+          { text: "终身学习", link: "/templates/learning-state" },
+          { text: "AI 学习", link: "/threads/part-3/1-ai-learning" },
+          { text: "项目实践", link: "/threads/part-3/2-ai-development-and-resource-layer" },
+          { text: "英语专题", link: "/threads/part-1/0-cefr" },
+        ],
+        sidebar: toSidebar(zhNavigation),
+        outline: { label: "本页目录", level: [2, 3] },
+        docFooter: { prev: "上一篇", next: "下一篇" },
+        lastUpdated: { text: "最后更新" },
+        returnToTopLabel: "返回顶部",
+        sidebarMenuLabel: "目录",
+        darkModeSwitchLabel: "外观",
+        langMenuLabel: "切换语言",
+      },
+    },
+    en: {
+      label: "English",
+      lang: "en-US",
+      link: "/en/",
+      title: "Lifelong Learning Guide for the AI Era",
+      description: defaultDescriptionEn,
+      themeConfig: {
+        siteTitle: "Lifelong Learning Guide for the AI Era",
+        nav: [
+          { text: "Lifelong Learning", link: "/en/templates/learning-state" },
+          { text: "AI Learning", link: "/en/threads/part-3/1-ai-learning" },
+          { text: "Project Practice", link: "/en/threads/part-3/2-ai-development-and-resource-layer" },
+          { text: "English", link: "/en/threads/part-1/0-cefr" },
+        ],
+        sidebar: toSidebar(enNavigation),
+      },
+    },
+  },
+  themeConfig: {
+    logo: "/assets/feature.svg",
+    siteTitle: "AI 时代终身学习指南",
+    search: { provider: "local" },
+    socialLinks: [{ icon: "github", link: "https://github.com/byoungd/up" }],
+    editLink: {
+      pattern: "https://github.com/byoungd/up/edit/master/docs/:path",
+      text: "编辑本页 / Edit this page",
+    },
+    footer: {
+      message: "正文 CC BY-NC 4.0；站点与工具代码 MIT。",
+      copyright: "Copyright © 2017-present byoungd and contributors",
+    },
+  },
+  transformPageData(pageData) {
+    const updated = pageData.frontmatter.updated;
+    const timestamp =
+      updated instanceof Date
+        ? updated.getTime()
+        : typeof updated === "string"
+          ? Date.parse(`${updated}T00:00:00Z`)
+          : Number.NaN;
+    if (Number.isFinite(timestamp)) {
+      pageData.lastUpdated = timestamp;
+    }
+  },
+  transformHead({ pageData }) {
+    const route = routeFromRelativePath(pageData.relativePath);
+    const canonical = `${siteUrl}${route}${route ? "/" : ""}`;
+    const isEnglish = route === "en" || route.startsWith("en/");
+    const title = pageData.title ||
+      (isEnglish ? "Lifelong Learning Guide for the AI Era" : "AI 时代终身学习指南");
+    const description =
+      pageData.frontmatter.description ||
+      `${title}. ${isEnglish ? defaultDescriptionEn : defaultDescription}`;
+    const image = `${siteUrl}assets/${isEnglish ? "feature-en.svg" : "feature.svg"}`;
+    return [
+      ["link", { rel: "canonical", href: canonical }],
+      ["meta", { property: "og:type", content: "article" }],
+      ["meta", { property: "og:title", content: title }],
+      ["meta", { property: "og:description", content: description }],
+      ["meta", { property: "og:url", content: canonical }],
+      ["meta", { property: "og:image", content: image }],
+      ["meta", { name: "twitter:title", content: title }],
+      ["meta", { name: "twitter:description", content: description }],
+      ["meta", { name: "twitter:image", content: image }],
+    ];
+  },
+});
